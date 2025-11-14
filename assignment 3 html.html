@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini E-Commerce Portal</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:0;
+            padding:0;
+            background:black;          /* Black Background */
+            color:white;               /* Text visible on black */
+        }
+        .navbar{
+            background: #007bff;       /* Blue Navbar */
+            padding: 12px;
+            color: white;
+        }
+        .navbar a{
+            color:white;
+            margin: 0 15px;
+            text-decoration:none;
+        }
+        h2{
+            margin-left:15px;
+        }
+        .product-box{
+            border:1px solid #007bff; /* Blue Border */
+            padding:10px;
+            width:200px;
+            margin:10px;
+            float:left;
+            text-align:center;
+            background:#111;          /* Dark gray product card */
+            border-radius:5px;
+        }
+        img{
+            width:180px;
+            height:150px;
+            border-radius:4px;
+        }
+        button{
+            padding:7px;
+            margin-top:5px;
+            width:100%;
+            background:#007bff;       /* Blue Buttons */
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#0056b3;       /* Darker Blue on hover */
+        }
+        input{
+            width:100%;
+            padding:7px;
+            margin-top:7px;
+            background:#222;
+            border:1px solid #007bff;
+            color:white;
+        }
+        form{
+            border:1px solid #007bff;
+            width:300px;
+            padding:15px;
+            margin:20px;
+            background:#111;
+            border-radius:5px;
+        }
+        .clear{
+            clear:both;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <b>MyShop</b>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact Us</a>
+    <a href="#">About Us</a>
+</div>
+
+<h2>Featured Products</h2>
+
+<div class="product-box">
+    <img src="data:image/jpeg;base64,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" alt="Wireless Headphones">
+    <h3>Wireless Headphones</h3>
+    <p>₹2,499</p>
+    <button>Buy</button>
+    <button>Add to Wishlist</button>
+    <button>View Reviews</button>
+</div>
+
+<div class="product-box">
+    <img src="https://m.media-amazon.com/images/I/61pIzNaNRWL.jpg" alt="Smartwatch">
+    <h3>Smartwatch Series X</h3>
+    <p>₹4,999</p>
+    <button>Buy</button>
+    <button>Add to Wishlist</button>
+    <button>View Reviews</button>
+</div>
+
+<div class="product-box">
+    <img src="https://media.istockphoto.com/id/184797262/photo/red-backpack-standing-on-white-background.jpg?s=612x612&w=0&k=20&c=XG0uyCVPt0eG2lDPXtoFCbHAzH2lWTTbeaXoqZhsaO4=" alt="Classic Backpack">
+    <h3>Classic Backpack</h3>
+    <p>₹1,799</p>
+    <button>Buy</button>
+    <button>Add to Wishlist</button>
+    <button>View Reviews</button>
+</div>
+
+<div class="product-box">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS3AA565O44Io2CyhJkIEEHLdzGBmdEvYyEqrkUypgHblDZH9wf3qs20u53gZj12vCtTzERE3-EetBkkSdgiahfNsvTQWMACSoOGugw7BjoU_RWuB8ENnOV" alt="Bluetooth Speaker">
+    <h3>Bluetooth Speaker</h3>
+    <p>₹1,299</p>
+    <button>Buy</button>
+    <button>Add to Wishlist</button>
+    <button>View Reviews</button>
+</div>
+
+<div class="clear"></div>
+
+<h2>User Registration</h2>
+<form onsubmit="return validateRegister()">
+    <label>Name:</label>
+    <input type="text" id="rname">
+    <label>Email:</label>
+    <input type="text" id="remail">
+    <label>Password:</label>
+    <input type="password" id="rpass">
+    <button type="submit">Register</button>
+</form>
+
+<h2>User Login</h2>
+<form onsubmit="return validateLogin()">
+    <label>Email:</label>
+    <input type="text" id="lemail">
+    <label>Password:</label>
+    <input type="password" id="lpass">
+    <button type="submit">Login</button>
+</form>
+
+<h2>Orders | Wishlist | Customer Care | Reports</h2>
+<ul>
+    <li>Your Orders List</li>
+    <li>Your Wishlist Items</li>
+    <li>Customer Care: 1800-123-456</li>
+    <li>Report an Issue</li>
+</ul>
+
+<script>
+function validateRegister(){
+    if(document.getElementById("rname").value=="" ||
+       document.getElementById("remail").value=="" ||
+       document.getElementById("rpass").value==""){
+        alert("All fields are required!");
+        return false;
+    }
+    alert("Registration Successful!");
+    return true;
+}
+
+function validateLogin(){
+    if(document.getElementById("lemail").value=="" ||
+       document.getElementById("lpass").value==""){
+        alert("Please enter email and password!");
+        return false;
+    }
+    alert("Login Successful!");
+    return true;
+}
+</script>
+
+</body>
+</html>
